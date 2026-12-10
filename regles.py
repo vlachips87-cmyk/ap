@@ -186,6 +186,12 @@ def vague(numero):
 #
 # Exemple : enlève le # au début de la ligne pour l'essayer.
 # creer_paquet("cheval", nom="Cheval de Troie", vie=80, vitesse=90, attaque=4, recompense=12, couleur="rose", forme="bombe")
+creer_defense("vleroy", nom="OMAzzz",
+prix=60, degats=6, portee=180, cadence=5,
+couleur="blanc", forme="antenne")
+
+creer_amelioration("vleroy", "A", nom="Tir renforcé", degats=3)
+creer_amelioration("vleroy", "B", nom="Longue portée", portee=40)
 
 
 lancer(globals())   # ne touche pas à cette ligne : elle lance le jeu

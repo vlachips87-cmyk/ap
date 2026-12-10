@@ -190,8 +190,8 @@ creer_defense("vleroy", nom="OMAzzz",
 prix=60, degats=6, portee=180, cadence=5,
 couleur="blanc", forme="antenne")
 
-creer_amelioration("vleroy", "A", nom="Tir renforcé", degats=3)
-creer_amelioration("vleroy", "B", nom="Longue portée", portee=40)
+creer_amelioration("vleroy", "A", nom="Tir renforcé", prix=50, degats=20)
+creer_amelioration("vleroy", "B", nom="Longue portée", prix=40, portee=40)
 
 
 lancer(globals())   # ne touche pas à cette ligne : elle lance le jeu

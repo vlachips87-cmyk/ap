@@ -119,6 +119,8 @@ def quand_paquet_touche(defense, paquet, degats):
 def quand_paquet_bloque(paquet, recompense):
     if paquet == "ver":
         envoyer("spam")
+    if paquet == "virus":
+        recompense = recompense + 5
     return recompense
 
 # Une vague commence.
@@ -175,6 +177,9 @@ def vague(numero):
         envoyer("rancongiciel")
     if numero >= 6:
         envoyer("chiffre")
+    if numero >= 2:
+        for i in range(numero // 2):
+            envoyer("botnet")
 
 
 # =============================================================================
@@ -215,6 +220,10 @@ creer_amelioration("vleroy", "B", nom="Longue portée", prix=40, portee=40)
 creer_paquet("chiffre", nom="Paquet chiffré",
 vie=80, vitesse=90, attaque=4, recompense=12,
 couleur="rose", forme="cadenas")
+
+creer_paquet("botnet", nom="Botnet",
+    vie=40, vitesse=130, attaque=2, recompense=8,
+    couleur="rose", forme="cadenas")
 
 
 lancer(globals())   # ne touche pas à cette ligne : elle lance le jeu((

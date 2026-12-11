@@ -109,6 +109,8 @@ def quand_paquet_touche(defense, paquet, degats):
         degats = degats * 2
     elif defense == "firewall" and paquet == "virus":
         degats = degats / 2
+    elif defense == "firewall" and paquet == "chiffre":
+        degats = 0
     return degats
 
 
@@ -160,6 +162,8 @@ def vague(numero):
         pause(3)
         afficher("Alerte : rançongiciel détecté !")
         envoyer("rancongiciel")
+    if numero >= 6:
+        envoyer("chiffre")
 
 
 # =============================================================================
@@ -197,5 +201,9 @@ couleur="blanc", forme="antenne")
 creer_amelioration("vleroy", "A", nom="Tir renforcé", prix=50, degats=20)
 creer_amelioration("vleroy", "B", nom="Longue portée", prix=40, portee=40)
 
+creer_paquet("chiffre", nom="Paquet chiffré",
+vie=80, vitesse=90, attaque=4, recompense=12,
+couleur="rose", forme="cadenas")
 
-lancer(globals())   # ne touche pas à cette ligne : elle lance le jeu
+
+lancer(globals())   # ne touche pas à cette ligne : elle lance le jeu((
